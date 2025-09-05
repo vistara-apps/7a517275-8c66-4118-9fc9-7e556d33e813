@@ -1,0 +1,14 @@
+{
+  "name": "RightsGuard",
+  "description": "RightsGuard is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://7a517275-8c66-4118-9fc9-7e556d33e813.vercel.app",
+  "properties": {
+    "app": {
+      "name": "RightsGuard",
+      "description": "RightsGuard is a Base Mini App built with Zara.",
+      "url": "https://7a517275-8c66-4118-9fc9-7e556d33e813.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

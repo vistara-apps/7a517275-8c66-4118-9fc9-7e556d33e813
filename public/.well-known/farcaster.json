@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "RightsGuard",
+    "subtitle": "Built with Zara",
+    "description": "RightsGuard is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://7a5172758c6641189fc97e556d33e813-03us.vercel.app",
+    "splashImageUrl": "https://7a5172758c6641189fc97e556d33e813-03us.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://7a5172758c6641189fc97e556d33e813-03us.vercel.app/image.png",
+    "tagline": "RightsGuard",
+    "screenshotUrls": [
+      "https://7a5172758c6641189fc97e556d33e813-03us.vercel.app/screenshot.png",
+      "https://7a5172758c6641189fc97e556d33e813-03us.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://7a5172758c6641189fc97e556d33e813-03us.vercel.app/api/webhook"
+  }
+}
